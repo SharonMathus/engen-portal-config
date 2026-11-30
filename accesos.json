@@ -624,6 +624,14 @@
     "filtroCorreo": true
   },
   {
+    "correoHash": "a637747d92122a142c1e7b6c1d9e09b4effa3dc692c3ed58463bed9aea2a0cf7",
+    "proyecto": "Capacitaci\u00F3n y DO",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNzhlN2JjNmMtNmI0ZS00NmRiLWI0NzItMWM1ODVlNjRiMWMxIiwidCI6IjIxMzIxMTkyLWYzNmItNGVmZC05MGY3LWFlOTc2ODExNTNlYyIsImMiOjR9",
+    "orden": 1,
+    "activo": true,
+    "filtroCorreo": false
+  },
+  {
     "correoHash": "c5ece81458dc538d19c61058d8d4ac19e94d1fafd27eaab98145381947d4892e",
     "proyecto": "OBI 3.0",
     "url": "https://app.powerbi.com/view?r=eyJrIjoiODNhYjFjNGYtMDljMS00YTRjLThlNmYtNDM5YWU2MzBjNzM2IiwidCI6IjIxMzIxMTkyLWYzNmItNGVmZC05MGY3LWFlOTc2ODExNTNlYyIsImMiOjR9",
@@ -745,11 +753,11 @@
   },
   {
     "correoHash": "156ad7291e546d77a42e7fbb390e63ff02012ab9334866d75dd45b6c7ca57993",
-    "proyecto": "Capital Humano",
-    "url": "https://app.powerbi.com/view?r=eyJrIjoiY2U0NzRmOTctN2UzZi00Zjc3LTk3OTUtM2QwZjcwNjc3YzU2IiwidCI6IjIxMzIxMTkyLWYzNmItNGVmZC05MGY3LWFlOTc2ODExNTNlYyIsImMiOjR9",
+    "proyecto": "Capacitaci\u00F3n y DO",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNzhlN2JjNmMtNmI0ZS00NmRiLWI0NzItMWM1ODVlNjRiMWMxIiwidCI6IjIxMzIxMTkyLWYzNmItNGVmZC05MGY3LWFlOTc2ODExNTNlYyIsImMiOjR9",
     "orden": 1,
     "activo": true,
-    "filtroCorreo": true
+    "filtroCorreo": false
   },
   {
     "correoHash": "93b8cd78b89a03485c61833b45dd3e860aadcef9cc992b052fbc9b8167f9bc1d",
@@ -2480,6 +2488,14 @@
     "filtroCorreo": true
   },
   {
+    "correoHash": "b3344c0ba71fcf56e3b8fff479203faa4ee96ff1f70431cfbb344851f0033669",
+    "proyecto": "Capacitaci\u00F3n y DO",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNzhlN2JjNmMtNmI0ZS00NmRiLWI0NzItMWM1ODVlNjRiMWMxIiwidCI6IjIxMzIxMTkyLWYzNmItNGVmZC05MGY3LWFlOTc2ODExNTNlYyIsImMiOjR9",
+    "orden": 1,
+    "activo": true,
+    "filtroCorreo": false
+  },
+  {
     "correoHash": "63d275104742a3d200b3409373c7e530c99fb087d414084663ce4b616cab45a8",
     "proyecto": "Dashboard Comercial",
     "url": "https://app.powerbi.com/view?r=eyJrIjoiMjFjOTRjMzAtNDIzYS00NDhjLTlhNmYtMDM1YmY2OWNlODVjIiwidCI6IjIxMzIxMTkyLWYzNmItNGVmZC05MGY3LWFlOTc2ODExNTNlYyIsImMiOjR9",
@@ -3100,6 +3116,14 @@
     "proyecto": "Squad",
     "url": "https://app.powerbi.com/view?r=eyJrIjoiNmNmZDEwOWItMjYxMy00N2JkLWFmZmItMGE1NWMxZTI4Mjk4IiwidCI6IjIxMzIxMTkyLWYzNmItNGVmZC05MGY3LWFlOTc2ODExNTNlYyIsImMiOjR9",
     "orden": 15,
+    "activo": true,
+    "filtroCorreo": false
+  },
+  {
+    "correoHash": "3dbac8fb4d8bf460930ca35beb92018b163001a291ef87d7c7cb80ef232c9d78",
+    "proyecto": "Capacitaci\u00F3n y DO",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNzhlN2JjNmMtNmI0ZS00NmRiLWI0NzItMWM1ODVlNjRiMWMxIiwidCI6IjIxMzIxMTkyLWYzNmItNGVmZC05MGY3LWFlOTc2ODExNTNlYyIsImMiOjR9",
+    "orden": 16,
     "activo": true,
     "filtroCorreo": false
   },
