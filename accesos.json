@@ -3200,6 +3200,38 @@
     "filtroCorreo": false
   },
   {
+    "correoHash": "716c34a5dcddc8b304e43a4ba04aa744be64a19491267a671854749641490a01",
+    "proyecto": "Proyectos Industrial",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNzFlYWQ0ZTMtMzQyZC00YjJlLWJkYzgtM2JkMjgyOWQ3MjUxIiwidCI6IjIxMzIxMTkyLWYzNmItNGVmZC05MGY3LWFlOTc2ODExNTNlYyIsImMiOjR9",
+    "orden": 1,
+    "activo": true,
+    "filtroCorreo": false
+  },
+  {
+    "correoHash": "716c34a5dcddc8b304e43a4ba04aa744be64a19491267a671854749641490a01",
+    "proyecto": "Importaciones",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZjQ4ODEzNjgtMDhiMC00MGNjLWEzMzItYjk5NzVlYWNhMGZmIiwidCI6IjIxMzIxMTkyLWYzNmItNGVmZC05MGY3LWFlOTc2ODExNTNlYyIsImMiOjR9",
+    "orden": 2,
+    "activo": true,
+    "filtroCorreo": false
+  },
+  {
+    "correoHash": "716c34a5dcddc8b304e43a4ba04aa744be64a19491267a671854749641490a01",
+    "proyecto": "EOL Originadores",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZGU1ZTBmMDYtOGVkYy00ZmRiLWE4MzMtNjgxMzcxMDUyZWUxIiwidCI6IjIxMzIxMTkyLWYzNmItNGVmZC05MGY3LWFlOTc2ODExNTNlYyIsImMiOjR9",
+    "orden": 3,
+    "activo": true,
+    "filtroCorreo": true
+  },
+  {
+    "correoHash": "716c34a5dcddc8b304e43a4ba04aa744be64a19491267a671854749641490a01",
+    "proyecto": "Dashboard Comercial",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMjFjOTRjMzAtNDIzYS00NDhjLTlhNmYtMDM1YmY2OWNlODVjIiwidCI6IjIxMzIxMTkyLWYzNmItNGVmZC05MGY3LWFlOTc2ODExNTNlYyIsImMiOjR9",
+    "orden": 4,
+    "activo": true,
+    "filtroCorreo": true
+  },
+  {
     "correoHash": "8c13f0fb33d2839f930f9eab6a9fc3ac9c69ce8d7bdd6c77fc9a46a9e17ff9b1",
     "proyecto": "Proyectos Industrial",
     "url": "https://app.powerbi.com/view?r=eyJrIjoiNzFlYWQ0ZTMtMzQyZC00YjJlLWJkYzgtM2JkMjgyOWQ3MjUxIiwidCI6IjIxMzIxMTkyLWYzNmItNGVmZC05MGY3LWFlOTc2ODExNTNlYyIsImMiOjR9",
