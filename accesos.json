@@ -520,6 +520,14 @@
     "filtroCorreo": false
   },
   {
+    "correoHash": "26f465765806d039b6787ba26d3387281d0af532a546512cd4ecba9494ed3298",
+    "proyecto": "Squad",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNmNmZDEwOWItMjYxMy00N2JkLWFmZmItMGE1NWMxZTI4Mjk4IiwidCI6IjIxMzIxMTkyLWYzNmItNGVmZC05MGY3LWFlOTc2ODExNTNlYyIsImMiOjR9",
+    "orden": 4,
+    "activo": true,
+    "filtroCorreo": false
+  },
+  {
     "correoHash": "0bc421eacc71ee19f6db8238c88bea18ce5c0754fa2f21fb47cfc3add0ddc65d",
     "proyecto": "An\u00E1lisis de \u00E9xito",
     "url": "https://app.powerbi.com/view?r=eyJrIjoiMWU2Mzk2NGItYzQ4OS00MjQ4LTkxMmQtZDlhZmFhZjdlYWQ3IiwidCI6IjIxMzIxMTkyLWYzNmItNGVmZC05MGY3LWFlOTc2ODExNTNlYyIsImMiOjR9",
