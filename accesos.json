@@ -2008,6 +2008,14 @@
     "filtroCorreo": false
   },
   {
+    "correoHash": "6cff0394abcd81e532fd81c6629097e48ad6bd6539b4ba283149b5d91d0957da",
+    "proyecto": "Dashboard Comercial",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMjFjOTRjMzAtNDIzYS00NDhjLTlhNmYtMDM1YmY2OWNlODVjIiwidCI6IjIxMzIxMTkyLWYzNmItNGVmZC05MGY3LWFlOTc2ODExNTNlYyIsImMiOjR9",
+    "orden": 2,
+    "activo": true,
+    "filtroCorreo": true
+  },
+  {
     "correoHash": "cf2fe4bf3315ffe9a1fa012795936e26a6d6af4d44d9d06540708c18c9b9275e",
     "proyecto": "Dashboard Comercial",
     "url": "https://app.powerbi.com/view?r=eyJrIjoiMjFjOTRjMzAtNDIzYS00NDhjLTlhNmYtMDM1YmY2OWNlODVjIiwidCI6IjIxMzIxMTkyLWYzNmItNGVmZC05MGY3LWFlOTc2ODExNTNlYyIsImMiOjR9",
